@@ -9,7 +9,7 @@ cd dotfiles && ./configure.sh
 
 ## Installs
 
-- APT: zsh, gdb, kitty, neovim, tmux, git, eza, aria2, clangd, cargo, ruby, stow + build deps
+- APT: zsh, gdb, kitty, neovim, tmux, git, eza, aria2, clangd, cargo, npm, ruby, stow + build deps
 - [Pwndbg](https://pwndbg.re) — official portable build, run with `pwndbg`
 - [pwninit](https://github.com/io12/pwninit) — cargo, `~/.local/bin/pwninit`
 - [one_gadget](https://github.com/david942j/one_gadget) — gem, `~/.local/bin/one_gadget`

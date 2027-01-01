@@ -74,7 +74,7 @@ install_one_gadget() {
 
 packages=(
   aria2 build-essential ca-certificates cargo clangd curl eza gdb git kitty liblzma-dev
-  libssl-dev neovim pkg-config python3-dev python3-venv ruby ruby-rubygems stow tmux
+  libssl-dev neovim npm pkg-config python3-dev python3-venv ruby ruby-rubygems stow tmux
   xz-utils zsh
 )
 sudo apt-get update
