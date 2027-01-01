@@ -97,7 +97,5 @@ bindkey "^[[1;5C" forward-word
 # end clear
 # clear
 
-ufetch
-
 alias ls='eza'
 alias slop='claude-hub -L --dangerously-skip-permissions'
